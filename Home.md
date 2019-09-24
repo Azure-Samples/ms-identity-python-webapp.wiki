@@ -1,0 +1,3 @@
+Welcome to the ms-identity-python-webapp wiki!
+
+Reminder to maintainers: If you make significant changes to the code structure, remember to also change the [Microsoft Docs here](https://docs.microsoft.com/en-us/azure/active-directory/develop/scenario-web-app-sign-user-app-configuration?tabs=python), and [there](https://docs.microsoft.com/en-us/azure/active-directory/develop/scenario-web-app-sign-user-sign-in?tabs=python).
